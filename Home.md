@@ -15,3 +15,5 @@ To compile WiiFlow v.5.5.0 you will need devkitPro devkitPPC r39-2 and libogc 2.
 # Download WiiFlow
 
 To download an official release go here - https://github.com/Fledge68/WiiFlow_Lite/releases
+
+To download a recent beta build less than 90 days old go here - https://github.com/Fledge68/WiiFlow_Lite/actions. Now select a workflow you want provided it has a green checkmark. On the page that opens scroll all the way down to see Artifacts and right next to the cube will be the download link.
