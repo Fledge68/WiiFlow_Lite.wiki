@@ -11,3 +11,7 @@ This wiki is a work in progress as of 9/29/21. I will try to add things when fre
 To compile WiiFlow v5.4.9 and below you will need devkitPro devkitPPC r30 and libogc 1.8.19.
 
 To compile WiiFlow v.5.5.0 you will need devkitPro devkitPPC r39-2 and libogc 2.3.1-1
+
+# Download WiiFlow
+
+To download an official release go here - https://github.com/Fledge68/WiiFlow_Lite/releases
