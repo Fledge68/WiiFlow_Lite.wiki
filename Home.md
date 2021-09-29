@@ -12,6 +12,8 @@ To compile WiiFlow v5.4.9 and below you will need devkitPro devkitPPC r30 and li
 
 To compile WiiFlow v.5.5.0 you will need devkitPro devkitPPC r39-2 and libogc 2.3.1-1
 
+Note: WiiFlow does not use the portlibs folder included in devkitPro. It uses it's own portlibs folder within the code. As of v5.5.0 the portlibs have been updated to the versions of 2020.
+
 # Download WiiFlow
 
 To download an official release go here - https://github.com/Fledge68/WiiFlow_Lite/releases
