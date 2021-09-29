@@ -1,6 +1,6 @@
 # WiiFlow Lite
 
-This is my mod or continuation of WiiFlow. WiiFlow is a Nintendo Wii homebrew app for booting games from a USB Device or SD card. It will also work on a Wiiu in Wii mode.
+This is my mod or continuation of WiiFlow. WiiFlow is a Nintendo Wii homebrew app for booting games from a USB Device or SD card. It will also work on a Wii U in Wii mode.
 
 As of v5.2.0 I changed the name back to WiiFlow to make things less complicated, But kept the WiiFlow Lite name on Github.
 
