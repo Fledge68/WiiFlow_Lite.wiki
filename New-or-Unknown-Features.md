@@ -28,7 +28,7 @@ Back in the day WiinnerTag was a free feature that was incorporated in some of t
 
 But now thanks to the RiiConnect24 discord server you can use RiiTag. You will need to manually modify wiiflow_lite.ini with notepad++. Look for the following:
 
-[GAMERCARD]
+[GAMERCARD]  
 gamercards=wiinnertag  
 gamercards_enable=no  
 wiinnertag_key=  
