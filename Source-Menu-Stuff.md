@@ -12,12 +12,12 @@ For plugins set x to the roms filename or if you use custom titles use the custo
 
 Here's an example of autobooting the homebrew app WiiMC: (note WiiMC must be in your Homebrew coverflow list)
 
-[BUTTON_3]
-image=Homebrew.png
-image_s=Homebrewb.png
-title=WiiMC
-source=homebrew
-autoboot=wiimc
+[BUTTON_3]  
+image=Homebrew.png  
+image_s=Homebrewb.png  
+title=WiiMC  
+source=homebrew  
+autoboot=wiimc  
 
 now when you click that button/cover in source menu/flow it will auto boot the wiimc app.
 
