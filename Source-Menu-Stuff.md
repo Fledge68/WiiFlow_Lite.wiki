@@ -19,5 +19,5 @@ title=WiiMC
 source=homebrew  
 autoboot=wiimc  
 
-now when you click that button/cover in source menu/flow it will auto boot the wiimc app.
+Now when you click that button/cover in source menu/flow it will auto boot the wiimc app.
 
