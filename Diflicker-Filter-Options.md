@@ -37,3 +37,5 @@ Here we try to explain the 6 choices:
 **On (high)** - barely off
 
 Some games might not use the filter, so you won't always notice a difference with either the safe or extended settings. 
+
+More info about deflicker filter - [https://gbatemp.net/threads/possible-to-disable-the-wiis-de-flicker-filter.477163/](https://gbatemp.net/threads/possible-to-disable-the-wiis-de-flicker-filter.477163/)
