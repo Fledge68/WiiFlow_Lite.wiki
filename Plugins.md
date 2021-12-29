@@ -17,6 +17,9 @@
 ### How do I rename my covers?
 
 
+### Where do I put my covers?
+
+
 ### How do I get the game snapshots and cartridge/disk images?
 
 
@@ -25,5 +28,3 @@
 
 ### What is platform.ini?
 
-
-### Where do I put my covers?
